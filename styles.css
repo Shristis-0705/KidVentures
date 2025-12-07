@@ -1,0 +1,245 @@
+body {
+  font-family: sans-serif;
+  background-color: #e0f7f7;
+  color: #3b2e2e;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header & top navigation */
+.cheader {
+  background-color: #008b8b; /* teal */
+  color: #3b2e2e;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 2px solid #00796b;
+}
+
+.cpagetitle {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* top navigation tabs look*/
+.ctopnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ctopnav a {
+  text-decoration: none;
+  color: #3b2e2e;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 1rem;
+  border: 1px solid transparent;
+}
+
+/* Focus tab CSS*/
+.ctabfocus {
+  background-color: #ff9800;
+  color: #3b2e2e;
+  font-weight: 600;
+}
+
+/* mouseaction on top tabs */
+.ctopnav a:hover,
+.ctopnav a:focus {
+  border-color: #ffcc80;
+  outline: 2px solid transparent;
+}
+
+/* Overall Layout look */
+.clayout {
+  display: flex;
+  min-height: 700px; /*??*/
+}
+
+/* left navigation */
+.csidenav {
+  width: 200px;
+  background-color: #008b8b;
+  border-right: 2px solid #00796b;
+  padding: 5px 5px 2px 0px;
+  margin-left: 0px;
+  color: #3b2e2e;
+  font-size: 1rem;
+}
+.csidenav a {
+  text-decoration: none;
+  color: #3b2e2e;
+}
+/*top level ui*/
+.csidenav > ul {
+  margin: 0;
+  padding-left: 5px;
+}
+/* for all li */
+.csidenav ul,
+li {
+  margin-top: 5px;
+  list-style: none;
+}
+/* for second level li */
+.csidenav ul ul li {
+  list-style: circle;
+  padding-left: 0;
+  margin: 0;
+}
+
+.csidenav a:hover,
+.csidenav a:focus {
+  text-decoration: underline;
+}
+
+/* main content area*/
+.cmain {
+  flex: auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #ff9800;
+  font-size: 1.5rem;
+  margin-top: 1;
+  margin-bottom: 10px;
+}
+
+/* main area grid*/
+.cregiongrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* region*/
+.cregioncard {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 12px;
+  text-align: justify;
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  color: #ff9800;
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+/* smaller text inside the region cards */
+.cregioncard p {
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+/* image  */
+.cregionimage {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 auto;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cregionimage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* button and action*/
+.cbutton {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #008b8b;
+  color: #3b2e2e;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: auto;
+  align-self: center;
+}
+
+.cbutton:hover,
+.cbutton:focus {
+  background-color: #06a18f;
+  outline: 2px solid transparent;
+}
+
+/* --------- Footer --------- */
+.cfooter {
+  text-align: left;
+  font-size: 0.5rem;
+  padding: 10px 12px;
+  color: #3b2e2e;
+  background-color: #008b8b;
+  border-top: 2px solid #00796b;
+}
+
+/* Responsive design*/
+@media (max-width: 700px) {
+  .clayout {
+    flex-direction: column-reverse;
+  }
+
+  .csidenav {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid #00796b;
+  }
+
+  .csidenav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+/*for sub pages*/
+/* parent  */
+.csubpagecontainer {
+  display: grid;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+/* row*/
+.csubpagerow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+/* image container*/
+.csubpageimagebox {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* image */
+.csubpageimage {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* sub page grid text block */
+.csubpagetextbox {
+  padding: 14px 16px;
+  font-size: 1rem;
+}
