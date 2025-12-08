@@ -9,7 +9,7 @@
     <!--SEO-->
     <meta
       name="description"
-      content="KidVentures India is a kid-friendly guide to North India. Learn about top cities, places to visit, land features, customs, costumes, and food before visiting India with kids."
+      content="KidVentures India is a kid-friendly guide to India. Learn about top cities, places to visit, land features, customs, costumes, and food before visiting India with kids."
     />
     <meta
       name="keywords"
@@ -25,18 +25,22 @@
 
       <!-- top navigation-->
       <nav class="ctopnav" aria-label="Main site tabs">
-        <!-- add class="active" on the page you are on ???-->
-        <a href="index.html" class="ctabfocus">Home</a>
+        <a href="index.html" class="ctabfocus" aria-current="page">Home</a>
         <a href="north.html" class="ctab">North</a>
         <a href="south.html" class="ctab">South</a>
         <a href="realeast.html" class="ctab">East</a>
         <a href="west.html" class="ctab">West</a>
+        <a href="contactme.html" class="ctab">ContactUs</a>
       </nav>
     </header>
-
+    <div class="chero">
+      <video autoplay muted playsinline loop>
+        <source src="Artifacts/flag.mp4" type="video/mp4" />
+      </video>
+    </div>
     <!-- Page Layout-->
     <div class="clayout">
-      <!-- left navigation-->
+      <!-- left navigation
       <nav class="csidenav" aria-label="Section navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -46,63 +50,106 @@
           <li><a href="west.html">West</a></li>
         </ul>
       </nav>
+      -->
 
       <!-- Main content below header and right of navigation-->
       <main class="cmain">
         <h1 class="cpageintrotitle">Adventure Awaits in India!</h1>
         <p>
-          This site is your guide to India's four big regions. Get ready to
-          explore mountains, sand-dunes, beaches, palaces and temples. Each
-          region page will show you fun facts about costumes, languages, food,
-          and places to visit so you feel excited and prepared for your trip.
+          This site is your guide to India's four big regions : North, South,
+          East, West. Get ready to explore mountains, sand-dunes, beaches,
+          palaces and temples. Each region page shares fun facts about attires,
+          languages, food, and places to visit so you feel excited and prepared
+          for your trip.
         </p>
         <!-- region cards -->
         <div class="cregiongrid">
+          <!-- region card 1 -->
           <div class="cregioncard">
-            <div class="cregionimage" aria-hidden="true">
+            <!-- image block -->
+            <div class="cregionimage">
               <img
                 src="Artifacts/Tajmahal.jpg"
-                alt="Tajmahal-A toumb fully made of marble"
+                alt="Tajmahal-A toumb made of marble"
               />
             </div>
-            <h2>North India</h2>
-            <p>Mountains, palaces, and famous landmarks like the Taj Mahal.</p>
-            <a href="north.html" class="cbutton">Explore North India</a>
+            <!-- text and button block  -->
+            <div class="cregiontextbtn">
+              <h2>North India</h2>
+              <p>
+                Mountains, palaces, and famous landmarks like the Taj Mahal.
+              </p>
+              <a href="north.html" class="cbutton">Explore</a>
+            </div>
           </div>
-
+          <!-- region card 2 -->
           <div class="cregioncard">
-            <div class="cregionimage" aria-hidden="true">
+            <div class="cregionimage">
               <img src="Artifacts/temple.jpg" alt="Mahabalipuram temple" />
             </div>
-            <h2>South India</h2>
-            <p>Coconut trees, beaches, and beautiful temples by the sea.</p>
-            <a href="south.html" class="cbutton">Explore South India</a>
+            <div class="cregiontextbtn">
+              <h2>South India</h2>
+              <p>Coconut trees, beaches, and beautiful temples by the sea.</p>
+              <a href="south.html" class="cbutton">Explore</a>
+            </div>
           </div>
-
+          <!-- region card 3 -->
           <div class="cregioncard">
-            <div class="cregionimage" aria-hidden="true">
+            <div class="cregionimage">
               <img
-                src="Artifacts/Tajmahal.jpg"
-                alt="Tajmahal-A toumb fully made of marble"
+                src="Artifacts/andaman.jpg"
+                alt="Blue waters of andaman islands"
               />
             </div>
-            <h2>East India</h2>
-            <p>Tea gardens, forests, rivers, waterfalls and wildlife.</p>
-            <a href="realeast.html" class="cbutton">Explore East India</a>
+            <div class="cregiontextbtn">
+              <h2>East India</h2>
+              <p>
+                Tea gardens, forests, rivers, waterfalls, Islands and wildlife.
+              </p>
+              <a href="realeast.html" class="cbutton">Explore</a>
+            </div>
           </div>
-
+          <!-- region card 4 -->
           <div class="cregioncard">
-            <div class="cregionimage" aria-hidden="true">
+            <div class="cregionimage">
               <img
-                src="Artifacts/Tajmahal.jpg"
-                alt="Tajmahal-A toumb fully made of marble"
+                src="Artifacts/ellora.jpg"
+                alt="Ancient stone temple carved down a mountain"
               />
             </div>
-            <h2>West India</h2>
-            <p>Deserts, forts, beaches, and busy cities like Mumbai.</p>
-            <a href="west.html" class="cbutton">Explore West India</a>
+            <div class="cregiontextbtn">
+              <h2>West India</h2>
+              <p>Deserts, forts, beaches, and busy cities like Mumbai.</p>
+              <a href="west.html" class="cbutton">Explore</a>
+            </div>
           </div>
         </div>
+        </br>
+        </br>
+        </br>
+        <div>
+          <a href="contactme.html" class="cbutton">Contact Us for all your travel needs!</a>
+        </div>
+
+        <br/>
+        <br/>
+          <!-- Fun Fact-->
+          <section class="cfunfact">
+            <div class="cfuncharacter">
+            <img src="Artifacts/pea.jpg" alt="Cartoon peacock" />
+            <div class="cbubble">
+            Hi explorer! Want a fun fact about "India"?
+            </div>
+            </div>
+            </section>
+            <!-- Fact box -->
+            <div class="cfactbox">
+            <p>
+              The Taj Mahal can look pink, white, or golden depending on the time of day!
+            </p>
+          </div>
+          </section>
+        
       </main>
     </div>
 
